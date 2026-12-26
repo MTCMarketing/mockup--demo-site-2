@@ -1,0 +1,25 @@
+{
+  "template": "evergreen-concrete",
+  "subdomain": "demo-site-2",
+  "business": {
+    "name": "Demo Site Two Concrete",
+    "owner": "Alex Morgan",
+    "phone": "(425) 555-0102",
+    "email": "hello@example.com",
+    "address": "200 Pine Ave, Bellevue, WA 98004",
+    "trade": "Concrete",
+    "region": "Bellevue, WA",
+    "slogan": "Built to last.",
+    "areas": [
+      "Bellevue",
+      "Redmond",
+      "Kirkland"
+    ],
+    "services": [
+      "Driveways",
+      "Patios",
+      "Foundations"
+    ]
+  },
+  "builtWith": "Evergreen Concrete"
+}
